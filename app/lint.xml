@@ -5,7 +5,7 @@
     <issue id="StringFormatInvalid" severity="error" />
     <issue id="StringFormatMatches" severity="error" />
 
-    <!-- Target API 36 is maintained deliberately; compilation uses SDK 37. -->
+    <!-- Target API 36 is maintained deliberately; compilation uses SDK 37.1. -->
     <issue id="OldTargetApi" severity="ignore" />
 
     <!-- Dependency upgrades are reviewed deliberately rather than driven by lint freshness notices. -->
