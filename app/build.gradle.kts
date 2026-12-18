@@ -11,7 +11,9 @@ plugins {
 
 android {
     namespace = "org.screenconsume.app"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "org.screenconsume.app"

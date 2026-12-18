@@ -31,7 +31,7 @@ See [PRIVACY.md](PRIVACY.md) for the data lifecycle and [SECURITY.md](SECURITY.m
 
 ## Build and verification
 
-Use Android Studio’s bundled JBR for local Gradle runs and set the IDE Gradle JDK and terminal `JAVA_HOME` to the same installation. Compile SDK is 37, target SDK is 36, minimum SDK is 26, and Java/Kotlin bytecode targets are 17. Build configuration lives in [app/build.gradle.kts](app/build.gradle.kts); contributor requirements and the full check matrix live in [AGENTS.md](AGENTS.md).
+Use Android Studio’s bundled JBR for local Gradle runs and set the IDE Gradle JDK and terminal `JAVA_HOME` to the same installation. Compile SDK is 37.1, target SDK is 36, minimum SDK is 26, and Java/Kotlin bytecode targets are 17. Build configuration lives in [app/build.gradle.kts](app/build.gradle.kts); contributor requirements and the full check matrix live in [AGENTS.md](AGENTS.md).
 
 ```sh
 ./gradlew testDebugUnitTest lintDebug :app:detektDebug :app:detektRelease assembleDebug

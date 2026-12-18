@@ -34,7 +34,7 @@ Preserve separation between platform collection, persistence, pure analytics, UI
 
 ## Build and verification
 
-Use Android Studio's bundled JBR to run Gradle (currently JDK 25.0.3). Set Android Studio's Gradle JDK and terminal `JAVA_HOME` to the same installation. Keep Java source/target compatibility and Kotlin JVM target at 17. Use Android SDK 37 for compilation; target SDK remains 36 and minimum SDK remains 26. Prefer the checked-in wrapper. Revalidate the build when upgrading the bundled JBR.
+Use Android Studio's bundled JBR to run Gradle (currently JDK 25.0.3). Set Android Studio's Gradle JDK and terminal `JAVA_HOME` to the same installation. Keep Java source/target compatibility and Kotlin JVM target at 17. Use Android SDK 37.1 for compilation; target SDK remains 36 and minimum SDK remains 26. Prefer the checked-in wrapper. Revalidate the build when upgrading the bundled JBR.
 
 ```sh
 ./gradlew testDebugUnitTest
